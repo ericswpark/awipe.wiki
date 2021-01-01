@@ -6,4 +6,4 @@ In addition, it doesn't make much sense for users to download awipe from the Pla
 
 ### More questions?
 
-Please refer to the FAQ section in the app itself (top-right > three dots menu).
+Please refer to the FAQ section in the app itself (top-right > three dots menu). The FAQ there is localized, too!
